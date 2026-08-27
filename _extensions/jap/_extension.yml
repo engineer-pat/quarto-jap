@@ -47,6 +47,13 @@ contributes:
         \usepackage{mathtools}
         \usepackage{physics}
         \usepackage[version=3]{mhchem}
+        \DeclareUnicodeCharacter{00B1}{\ensuremath{\pm}}
+        \DeclareUnicodeCharacter{00B5}{\ensuremath{\mu}}
+        \DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+        \DeclareUnicodeCharacter{2006}{\,}
+        \DeclareUnicodeCharacter{2013}{--}
+        \DeclareUnicodeCharacter{2014}{---}
+        \DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
         \usepackage{orcidlink}
         \usepackage{float}
         \floatplacement{table}{htb}
