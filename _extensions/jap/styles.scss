@@ -18,6 +18,13 @@ $gray-900: #333;
 $black:    #000;
 // scss-docs-end gray-color-variables
 
+// AIP Publishing's masthead/accent orange, as seen on the Journal of
+// Applied Physics site and PDF running headers (pubs.aip.org/aip/jap).
+// This is a visual approximation, not an official brand hex -- tweak
+// here if you have AIP's exact value.
+$jap-orange:      #f0631d;
+$jap-orange-dark: #c94e14;
+
 // Options
 //
 // Quickly modify global styling by enabling or disabling optional features.
@@ -78,6 +85,44 @@ $headings-color:              inherit !default;
 
 /*-- scss:rules --*/
 
+// Masthead bar, styled after the "Journal of Applied Physics | ARTICLE |
+// pubs.aip.org/aip/jap" running header on the journal's own PDF/HTML pages.
+#jap-masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacer;
+  background-color: $jap-orange;
+  color: $white;
+  font-family: $font-family-sans-serif;
+  padding: 0.6em 1.25em;
+  border-bottom: 4px solid $jap-orange-dark;
+  .jap-masthead-title {
+    font-weight: 700;
+    line-height: 1.15;
+    font-size: 1.05em;
+    text-transform: none;
+  }
+  .jap-masthead-right {
+    display: flex;
+    align-items: center;
+    gap: 0.9em;
+    font-size: 0.85em;
+    white-space: nowrap;
+  }
+  .jap-masthead-tag {
+    border: 1px solid rgba(255,255,255,0.85);
+    border-radius: 2px;
+    padding: 0.15em 0.6em;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+  a {
+    color: $white;
+    &:hover { color: $white; text-decoration: underline; }
+  }
+}
+
 .text-base-md {
   font-family: $font-family-sans-serif-alt;
   font-size: 18px!important;
@@ -106,7 +151,7 @@ $headings-color:              inherit !default;
       display: block;
       font-size:21px;
       font-weight: 700;
-      color: #0e70a0;
+      color: $jap-orange-dark;
       &::before{
         content: "SECTION ";
       }
@@ -189,7 +234,7 @@ $headings-color:              inherit !default;
     section.quarto-abstract{
       @extend .text-base-md ;
       padding: $spacer/2 $spacer;
-      border-bottom: 2px solid $link-color;
+      border-bottom: 2px solid $jap-orange;
       div.quarto-abstract-block {
         margin-bottom: 1em!important;
         .abstract .abstract-title{

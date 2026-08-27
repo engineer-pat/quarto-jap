@@ -104,6 +104,17 @@ pageheader:
   right: 'First Author et al.: Short title'
 ```
 
+### HTML styling
+
+The HTML output includes a masthead bar styled after the "Journal of
+Applied Physics | ARTICLE | pubs.aip.org/aip/jap" running header used on
+the journal's own PDF/HTML pages, in AIP's orange. The exact hex
+(`$jap-orange` in `_extensions/jap/styles.scss`) is a visual approximation,
+not an official brand color -- adjust it there if you have AIP's exact
+value. This styling is HTML-only; the PDF output stays plain
+black-and-white, consistent with a REVTeX manuscript submission (AIP's own
+typesetting adds the color when the paper is actually published).
+
 ### Bibliography
 
 AIP journals traditionally use numeric, order-of-appearance citations via
