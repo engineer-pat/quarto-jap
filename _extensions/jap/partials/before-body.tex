@@ -1,0 +1,17 @@
+% As a general rule, do not put math, special symbols or citations
+% in the abstract or keywords.
+$if(abstract)$
+\begin{abstract}
+$abstract$
+\end{abstract}
+$endif$
+
+$if(pacs)$
+\pacs{$for(pacs)$$pacs$$sep$, $endfor$}
+$endif$
+$if(keywords)$
+\keywords{$for(keywords)$$keywords$$sep$, $endfor$}
+$endif$
+
+% make the title area
+\maketitle

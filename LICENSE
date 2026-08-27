@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 Patrick Finnerty
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to
+deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
+
+---
+
+This MIT license applies to the Quarto extension code in this repository
+(the `_extensions/jap` Lua filters, Pandoc/LaTeX/HTML templates and
+partials, `styles.scss`, and `template.qmd`), which was written for this
+project, following the same overall extension architecture as
+David Folio's MIT-licensed [`quarto-ieee`](https://github.com/dfolio/quarto-ieee).
+
+The bundled REVTeX 4.2 files (`revtex4-2.cls`, `aip4-2.rtx`,
+`aipnum4-2.bst`, `aipauth4-2.bst`) are Copyright (c) the American Physical
+Society and are distributed under the LaTeX Project Public License (LPPL);
+see the header of each file and <https://journals.aps.org/revtex/> for
+details. The bundled `aip.csl` citation style ("AIP Style Manual, 4th
+edition") is from the [Zotero Style Repository](https://www.zotero.org/styles)
+and is licensed CC BY-SA 3.0.

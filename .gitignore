@@ -1,0 +1,18 @@
+.Rproj
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+/.luarc.json
+quarto-jap.Rproj
+
+README.html
+
+# REVTeX/bibtex side-output (footnote & control records for real bibtex
+# compiles of the .tex; citeproc, which this template uses by default,
+# doesn't need it)
+templateNotes.bib
+*Notes.bib
+
+/.quarto/
+_freeze/

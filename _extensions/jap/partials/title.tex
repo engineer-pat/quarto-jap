@@ -1,0 +1,34 @@
+% paper title
+% can use linebreaks \\ within to get better formatting as desired
+% Do not put math or special symbols in the title.
+$if(title)$
+\title{$title$}
+$endif$
+
+$for(by-author)$
+\author{$author.tex()$}
+$if(by-author.email)$
+$if(by-author.attributes.corresponding)$
+\email[Corresponding author: ]{$by-author.email$}
+$else$
+\email{$by-author.email$}
+$endif$
+$endif$
+$if(by-author.url)$
+\homepage{$by-author.url$}
+$endif$
+$if(by-author.affiliations)$
+$for(by-author.affiliations)$
+\affiliation{$affiliation.tex()$}
+$endfor$
+$endif$
+$if(by-author.note.text)$
+\thanks{$by-author.note.text$}
+$endif$
+
+$endfor$
+$if(collaboration)$
+\collaboration{$collaboration$}
+$endif$
+
+\date{$if(date)$$date$$else$\today$endif$}

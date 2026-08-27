@@ -1,0 +1,6 @@
+project:
+  output-dir: .
+
+formats:
+  jap-pdf: default
+  jap-html: default

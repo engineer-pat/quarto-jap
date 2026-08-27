@@ -1,0 +1,15 @@
+$if(funding)$
+\begin{acknowledgments}
+$for(funding)$$for(funding.statement)$$funding.statement$$endfor$$endfor$
+\end{acknowledgments}
+$endif$
+$if(acknowledgments)$
+\begin{acknowledgments}
+$acknowledgments$
+\end{acknowledgments}
+$endif$
+
+$if(data-availability)$
+\section*{Data Availability}
+$data-availability$
+$endif$
